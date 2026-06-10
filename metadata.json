@@ -1,0 +1,6 @@
+{
+  "name": "CleanUSA",
+  "description": "Professional single-page website for CleanUSA Cleaning Services featuring interactive before/after sliders, service descriptions, and booking system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
